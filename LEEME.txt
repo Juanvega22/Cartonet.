@@ -1,0 +1,4 @@
+CARTONET - paquete para GitHub Pages
+1) Sube TODO el contenido a tu repositorio (index.html + carpeta ecoaccion/ con su index.html). Reemplaza lo anterior.
+2) El boton "Visitar EcoAcción San Roque" abre ecoaccion/index.html: siempre la ultima version (9 fotos, videos, responsive).
+3) Espera 1-2 minutos y recarga con Ctrl+F5.
